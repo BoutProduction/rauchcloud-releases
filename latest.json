@@ -1,0 +1,9 @@
+{
+  "product": "RauchCloud Downloader",
+  "version": "0.0.0",
+  "channel": "stable",
+  "releasedAt": null,
+  "releaseNotesUrl": "https://github.com/BoutProduction/rauchcloud-releases/releases",
+  "downloadUrl": null,
+  "minimumSupportedVersion": null
+}
