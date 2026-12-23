@@ -1,18 +1,35 @@
-# RauchCloud Downloader — Releases
+# RauchCloud Downloader
 
-Public download and update-metadata repository.
+**RauchCloud Downloader** is a desktop application for downloading and organizing music from SoundCloud. It provides a dedicated interface for adding SoundCloud links or search terms, managing downloads, and keeping your music library organized.
 
-- Source code (private): [BoutProduction/rauchcloud-source](https://github.com/BoutProduction/rauchcloud-source)
-- Releases: [GitHub Releases](https://github.com/BoutProduction/rauchcloud-releases/releases)
+## What it does
 
-## Update metadata
+- Download tracks and playlists from SoundCloud.
+- Add content using a SoundCloud URL or a search term.
+- Manage active and queued downloads in one place.
+- Add available track metadata to downloaded files.
+- Customize file names and download settings.
+- Configure parallel downloads and automatic update checks.
+- Use the interface in German or English.
 
-The app can check this public raw file without authentication:
+RauchCloud is built with **C#**, **.NET** and **Avalonia UI**.
+
+## Download
+
+Get the latest available version from the [GitHub Releases](https://github.com/BoutProduction/rauchcloud-releases/releases) page.
+
+The application checks the public update metadata here:
 
 `https://raw.githubusercontent.com/BoutProduction/rauchcloud-releases/main/latest.json`
 
-A release workflow should update `latest.json` whenever a new Windows build is published. Do not publish source code or secrets here.
+## Project status
 
-## Current status
+RauchCloud is under active development. Features, supported platforms and release availability may change between versions. Check the release notes for the contents of each published build.
 
-Repository scaffold initialized. No verified application build has been published yet.
+## Disclaimer
+
+RauchCloud is an independent, community-developed project and is not affiliated with, endorsed by, or officially connected to SoundCloud. Please respect copyright, platform terms and the rights of content creators. Only download content you are authorized to download.
+
+---
+
+© BoutProduction
